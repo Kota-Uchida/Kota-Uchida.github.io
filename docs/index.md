@@ -14,8 +14,8 @@ affiliation: The University of Tokyo
 affiliation_url: https://www.u-tokyo.ac.jp/en/
 
 # Portrait (shown at a 4:5 ratio, e.g. 480×600 px JPEG under ~80 KB).
-photo: assets/images/portrait.png
-photo2: assets/images/mitou.png
+photo: assets/images/mitou.png
+photo2: assets/images/orca2.png
 
 links:
   - label: CV
